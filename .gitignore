@@ -1,0 +1,38 @@
+# ===========================
+# IDE & Editor
+# ===========================
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Node / Frontend
+# ===========================
+node_modules/
+dist/
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+
+# ===========================
+# Java / Maven
+# ===========================
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# Secret configuration files (API keys, credentials)
+**/*-secret.yml
+**/application-secret.*
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
